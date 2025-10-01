@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jot-It</title>
+    <link rel="stylesheet" href="style/notes.css">
+</head>
+<body>
+
+    <form action="#" id="note-form">
+        <div class="content flex">
+            <div class="note-name">
+                <input type="text" maxlength="20" name="title" id="note_title" placeholder="Title">
+            </div>
+            <div class="main-content">
+                <textarea name="content" id="note-content" placeholder="Enter your note" minlength="10" maxlength="500" required></textarea>
+            </div>
+        </div>
+        
+        <div class="save flex">
+            <button type="submit" id="save-note">Save</button>
+            <button type="submit" id="delete">Clear</button>
+        </div>
+        
+    </form>
+
+   
+</body>
+</html>

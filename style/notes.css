@@ -1,0 +1,66 @@
+* {
+    box-sizing: border-box;
+    text-decoration: none;
+    list-style: none;
+}
+
+form {
+    height: 97.5vh;
+    padding: 10px;
+}
+
+.flex {
+    display: flex;
+}
+
+form .content {
+    flex-direction: column;
+    gap: 8px;
+}
+
+.main-content .content  {
+    flex-direction: column;
+    gap: 8px;
+}
+
+.note-name input {
+    font-weight: bold;
+    border: none;
+    height: 20px;
+    outline: none;
+    font-size:20px;
+}
+
+.main-content {
+    height: 80vh;
+    margin: 0 0 10px 0;
+}
+
+.main-content textarea {
+    font-size: 14px;
+    height: 100%;
+    width: 100%;
+    padding: 10px;
+    background-color: #dadada;
+    border-radius: 5px;
+    resize: none;
+    border: none;
+    outline: none;
+}
+
+form .save {
+    gap: 15px;
+}
+
+form .save button {
+    background-color: #dadada;
+    font-size: 14px;
+    width: 80px;
+    height: 30px;
+    border: none;
+    border-radius: 5px;
+}
+
+::placeholder {
+    color: black;
+}

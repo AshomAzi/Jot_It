@@ -1,0 +1,41 @@
+* {
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+
+.notes {
+    min-height: 97.5vh;
+    min-width: 100%;
+    padding:  0 10px 10px;
+    border: 1px solid black;
+    border-radius: 10px;
+    background-color: #dfdfdf;
+}
+
+.notes ol {
+    padding: 0;
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.notes ol li {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    border-radius: 5px; 
+    height: 35px;
+    width: 100%;
+    font-size: 20px;
+    padding: 10px;
+}
+
+.notes ol li a {
+    color:initial;
+}
+
+.notes ol li:nth-child(odd){
+    background-color: #5c5b5b;
+}
+

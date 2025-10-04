@@ -13,6 +13,28 @@
     background-color: #dfdfdf;
 }
 
+.notes .head {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.notes p {
+    border: 1px solid black;
+    border-radius: 8px;
+    color: #000000;
+    padding: 8px;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+}
+
+.notes p a {
+    color: #000000;
+}
+
+
+
 .notes ol {
     padding: 0;
     display: flex;
